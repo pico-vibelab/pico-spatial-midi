@@ -1,6 +1,6 @@
 # Resonance Stage 3D
 
-Resonance Stage 3D is a native port of the Web MIDI keyboard simulator. It runs in Shared Space using Kotlin, PICO Spatial SDK 0.13.3, and SpatialUI.
+Resonance Stage 3D is a native port of the Web MIDI keyboard simulator. It runs in Shared Space using Kotlin, PICO Spatial SDK 6.3.4, and SpatialUI.
 
 ## Features
 
