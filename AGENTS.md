@@ -37,9 +37,9 @@ Native PICO Spatial version of the existing Web MIDI keyboard simulator. It runs
 ./gradlew assembleDebugAndroidTest
 adb install -r --no-streaming ./app/build/outputs/apk/deviceTest/PicoSpatialMidi-3D-v1.1.2-debug.apk
 adb install -r --no-streaming ./app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
-adb shell am instrument -w -r -e class com.haisnap.spatialmidi.audio.NativeSynthEngineInstrumentedTest com.haisnap.resonancestage3d.test/com.haisnap.spatialmidi.audio.AudioTestRunner
+adb shell am instrument -w -r -e class com.haisnap.spatialmidi.audio.NativeSynthEngineInstrumentedTest io.github.picovibelab.resonancestage3d.test/com.haisnap.spatialmidi.audio.AudioTestRunner
 pico-cli app install ./app/build/outputs/apk/deviceTest/PicoSpatialMidi-3D-v1.1.2-debug.apk
-pico-cli app launch com.haisnap.resonancestage3d --activity com.haisnap.spatialmidi.platform.LaunchActivity
+pico-cli app launch io.github.picovibelab.resonancestage3d --activity com.haisnap.spatialmidi.platform.LaunchActivity
 ```
 
 ## Audio constraints

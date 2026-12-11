@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.haisnap.resonancestage3d"
+        applicationId = "io.github.picovibelab.resonancestage3d"
         minSdk = 35
         targetSdk = 35
         versionCode = 4
